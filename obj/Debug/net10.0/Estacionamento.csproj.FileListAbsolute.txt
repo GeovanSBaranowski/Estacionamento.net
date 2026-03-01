@@ -1,0 +1,14 @@
+C:\Estacionaemnto - c#\Estacionamento\bin\Debug\net10.0\Estacionamento.exe
+C:\Estacionaemnto - c#\Estacionamento\bin\Debug\net10.0\Estacionamento.deps.json
+C:\Estacionaemnto - c#\Estacionamento\bin\Debug\net10.0\Estacionamento.runtimeconfig.json
+C:\Estacionaemnto - c#\Estacionamento\bin\Debug\net10.0\Estacionamento.dll
+C:\Estacionaemnto - c#\Estacionamento\bin\Debug\net10.0\Estacionamento.pdb
+C:\Estacionaemnto - c#\Estacionamento\obj\Debug\net10.0\Estacionamento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Estacionaemnto - c#\Estacionamento\obj\Debug\net10.0\Estacionamento.AssemblyInfoInputs.cache
+C:\Estacionaemnto - c#\Estacionamento\obj\Debug\net10.0\Estacionamento.AssemblyInfo.cs
+C:\Estacionaemnto - c#\Estacionamento\obj\Debug\net10.0\Estacionamento.csproj.CoreCompileInputs.cache
+C:\Estacionaemnto - c#\Estacionamento\obj\Debug\net10.0\Estacionamento.dll
+C:\Estacionaemnto - c#\Estacionamento\obj\Debug\net10.0\refint\Estacionamento.dll
+C:\Estacionaemnto - c#\Estacionamento\obj\Debug\net10.0\Estacionamento.pdb
+C:\Estacionaemnto - c#\Estacionamento\obj\Debug\net10.0\Estacionamento.genruntimeconfig.cache
+C:\Estacionaemnto - c#\Estacionamento\obj\Debug\net10.0\ref\Estacionamento.dll
